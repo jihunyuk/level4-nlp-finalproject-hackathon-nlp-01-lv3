@@ -1,5 +1,7 @@
 # 📌 Video Scene Search System
 
+엔엘핑(NLPing) 팀은 2025년 2월 네이버 부스트캠프 AI Tech 7기 기업 연계 해커톤에서 **티빙 부문 1위**를 차지했습니다. [티빙의 우수팀 소개](https://kr.linkedin.com/posts/tving_tving-%ED%8B%B0%EB%B9%99-%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-activity-7308350348828491777-4fwM)
+
 ## 프로젝트 개요
 ### 🎯 주제
 TVING 해커톤에서 영상 검색 시스템을 구축하는 과제를 수행하였습니다. 사용자가 원하는 장면을 쉽게 탐색할 수 있도록 Video-to-Text 및 Text-to-Frame 모델을 개발하였으며, 검색 성능을 최적화하기 위해 CLIP, BLIP2, Scene Description 임베딩을 활용한 RankFusion 검색시스템을 구현했습니다.
@@ -50,7 +52,7 @@ TVING 해커톤에서 영상 검색 시스템을 구축하는 과제를 수행�
 ## 👥 팀 구성 및 역할
 | 이름 | 역할 |
 |------|------|
-| **육지훈** | 비디오 데이터 전처리 & 장면 탐지 분할, 프레임 추출 및 이미지 임베딩 생성, Streamlit 기반 장면 검색 시스템 개발, Reranking 기반 검색 성능 개선 |
+| **[육지훈](https://github.com/jihunyuk)** | 프로젝트 리드, [비디오 전처리 및 장면 탐지·분할](https://github.com/boostcampaitech7/level4-nlp-finalproject-hackathon-nlp-01-lv3/commit/f5ff04942c9649391de2545e099f31787f2e4309), 프레임 추출 및 이미지 임베딩 생성, Streamlit 기반 장면 검색 시스템 개발, Reranking 기반 검색 성능 개선 |
 | **전진** | 테스트 데이터셋 및 벤치마크 구축, 계층적 리트리버 구조 설계, Rank Fusion Retrieval |
 | **허윤서** | VTT & TTV app.py 제작, 멀티모달 임베딩, Rank Fusion Retrieval 구축 |
 | **정준한** | VLM & VideoLM 추론 코드 모듈화, Streamlit 기반 평가도구 & 데모 구현 |
